@@ -1,0 +1,30 @@
+lvgl/CMakeFiles/lvgl.dir/src/libs/tjpgd/tjpgd.c.o: \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/lvgl/src/libs/tjpgd/tjpgd.c \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/stdc-predef.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/lvgl/src/libs/tjpgd/tjpgd.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/lvgl/src/libs/tjpgd/../../lv_conf_internal.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/lvgl/src/libs/tjpgd/../../lv_conf_kconfig.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/lv_conf.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/lvgl/src/libs/tjpgd/tjpgdcnf.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/string.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/libc-header-start.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/features.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/features-time64.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/wordsize.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/timesize.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/sys/cdefs.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/long-double.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/gnu/stubs.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/gnu/stubs-lp64.h \
+ /home/wwj/linux/rv1126b/work/ELF-RV1126B-linux-source/prebuilts/gcc/linux-x86/aarch64/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu/lib/gcc/aarch64-none-linux-gnu/10.3.1/include/stddef.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/types/locale_t.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/types/__locale_t.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/strings.h \
+ /home/wwj/linux/rv1126b/work/ELF-RV1126B-linux-source/prebuilts/gcc/linux-x86/aarch64/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu/lib/gcc/aarch64-none-linux-gnu/10.3.1/include/stdint.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/stdint.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/types.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/typesizes.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/time64.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/wchar.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/stdint-intn.h \
+ /home/wwj/linux/rv1126b/rv1126b_rootfs/usr/include/bits/stdint-uintn.h

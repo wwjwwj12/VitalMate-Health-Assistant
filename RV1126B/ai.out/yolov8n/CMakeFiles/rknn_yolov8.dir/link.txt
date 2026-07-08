@@ -1,0 +1,2 @@
+/usr/bin/ar qc librknn_yolov8.a CMakeFiles/rknn_yolov8.dir/src/process.cc.o CMakeFiles/rknn_yolov8.dir/src/yolov8_zero_copy.cc.o
+/usr/bin/ranlib librknn_yolov8.a

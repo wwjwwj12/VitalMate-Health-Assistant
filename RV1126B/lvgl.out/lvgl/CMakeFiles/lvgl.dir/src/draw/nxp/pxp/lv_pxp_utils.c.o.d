@@ -1,0 +1,7 @@
+lvgl.out/lvgl/CMakeFiles/lvgl.dir/src/draw/nxp/pxp/lv_pxp_utils.c.o: \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/nxp/pxp/lv_pxp_utils.c \
+ /usr/include/stdc-predef.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/nxp/pxp/lv_pxp_utils.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/nxp/pxp/../../../lv_conf_internal.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/nxp/pxp/../../../lv_conf_kconfig.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lv_conf.h

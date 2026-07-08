@@ -1,0 +1,7 @@
+lvgl.out/lvgl/CMakeFiles/lvgl.dir/src/draw/renesas/dave2d/lv_draw_dave2d_label.c.o: \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_label.c \
+ /usr/include/stdc-predef.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/renesas/dave2d/../../../lv_conf_internal.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/renesas/dave2d/../../../lv_conf_kconfig.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lv_conf.h

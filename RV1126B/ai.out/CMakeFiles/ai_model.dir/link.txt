@@ -1,0 +1,2 @@
+/usr/bin/ar qc libai_model.a CMakeFiles/ai_model.dir/src/ai_manager.cc.o
+/usr/bin/ranlib libai_model.a

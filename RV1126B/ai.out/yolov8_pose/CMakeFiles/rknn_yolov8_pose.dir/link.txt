@@ -1,0 +1,2 @@
+/usr/bin/ar qc librknn_yolov8_pose.a CMakeFiles/rknn_yolov8_pose.dir/src/postprocess.cc.o CMakeFiles/rknn_yolov8_pose.dir/src/yolov8-pose.cc.o
+/usr/bin/ranlib librknn_yolov8_pose.a

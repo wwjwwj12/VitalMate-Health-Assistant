@@ -1,0 +1,2 @@
+/usr/bin/ar qc librknn_whisper.a CMakeFiles/rknn_whisper.dir/src/process.cc.o CMakeFiles/rknn_whisper.dir/src/whisper.cc.o CMakeFiles/rknn_whisper.dir/src/whisper_model.cc.o
+/usr/bin/ranlib librknn_whisper.a

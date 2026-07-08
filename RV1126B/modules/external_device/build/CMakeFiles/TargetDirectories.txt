@@ -1,0 +1,3 @@
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/external_device/build/CMakeFiles/ware_test.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/external_device/build/CMakeFiles/edit_cache.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/external_device/build/CMakeFiles/rebuild_cache.dir

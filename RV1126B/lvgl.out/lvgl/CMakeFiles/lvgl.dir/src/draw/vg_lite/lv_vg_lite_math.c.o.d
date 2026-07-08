@@ -1,0 +1,7 @@
+lvgl.out/lvgl/CMakeFiles/lvgl.dir/src/draw/vg_lite/lv_vg_lite_math.c.o: \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/vg_lite/lv_vg_lite_math.c \
+ /usr/include/stdc-predef.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/vg_lite/lv_vg_lite_math.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/vg_lite/../../lv_conf_internal.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lvgl/src/draw/vg_lite/../../lv_conf_kconfig.h \
+ /home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl/lv_conf.h

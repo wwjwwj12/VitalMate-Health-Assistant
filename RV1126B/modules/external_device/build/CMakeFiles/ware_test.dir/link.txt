@@ -1,0 +1,1 @@
+/home/wwj/linux/rv1126b/work/ELF-RV1126B-linux-source/prebuilts/gcc/linux-x86/aarch64/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-g++ --sysroot=/home/wwj/linux/rv1126b/rv1126b_rootfs CMakeFiles/ware_test.dir/uart.cc.o CMakeFiles/ware_test.dir/ware_radar/ware_radar.cc.o -o ware_test   -L/usr/lib/aarch64-linux-gnu 

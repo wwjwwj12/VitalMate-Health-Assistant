@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblvgl_module.a CMakeFiles/lvgl_module.dir/lvgl_manager.cc.o CMakeFiles/lvgl_module.dir/wifi_manager.cc.o CMakeFiles/lvgl_module.dir/health_screen.cc.o CMakeFiles/lvgl_module.dir/calibration_screen.cc.o
+/usr/bin/ranlib liblvgl_module.a

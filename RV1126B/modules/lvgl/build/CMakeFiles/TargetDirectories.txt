@@ -1,0 +1,16 @@
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/CMakeFiles/edit_cache.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/CMakeFiles/rebuild_cache.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/CMakeFiles/list_install_components.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/CMakeFiles/install.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/CMakeFiles/install/local.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/CMakeFiles/install/strip.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/lvgl.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/lvgl_thorvg.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/lvgl_examples.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/lvgl_demos.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/edit_cache.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/rebuild_cache.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/list_install_components.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/install.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/install/local.dir
+/home/wwj/linux/rv1126b/app/yolov8_test/modules/lvgl_v9_demo/build/lvgl/CMakeFiles/install/strip.dir
